@@ -1,0 +1,28 @@
+# Large data files
+archive.zip
+*.zip
+
+# Dataset (too large for GitHub)
+crop disease/PlantVillage/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
