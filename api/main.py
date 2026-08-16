@@ -6,12 +6,11 @@ from PIL import Image
 from io import BytesIO
 import tensorflow as tf
 import os
-import requests
 
 app = FastAPI()
 
 app.add_middleware(
-    CORSMiddleware,
+    CORSMiddleware ,
     allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
@@ -71,7 +70,6 @@ async def predict(file: UploadFile = File(...)):
         "confidence": float(confidence)
     }
 
-
-
 if __name__ == "__main__":
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run(app, host="0.0.0.0", port=port)

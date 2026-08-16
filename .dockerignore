@@ -1,0 +1,12 @@
+.git
+.idea
+.venv
+.ipynb_checkpoints
+archive.zip
+*.zip
+crop disease/
+frontend/
+models/
+cropdis.ipynb
+__pycache__/
+*.pyc
